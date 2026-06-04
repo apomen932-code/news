@@ -69,9 +69,16 @@ function getAllInterests() {
 
 function getInterestMatches(item) {
   const text = normalizeText(
-    `${item.title} ${item.why_important} ${item.ai_commentary} ${item.summary_30s} ${(item.matched_keywords || []).join(" ")}`
+    `${item.title} ${item.why_important} ${getAiSummary(item)} ${(item.matched_keywords || []).join(" ")}`
   );
   return getAllInterests().filter((interest) => text.includes(normalizeText(interest)));
+}
+
+function getAiSummary(item) {
+  if (item.ai_summary) return item.ai_summary;
+  if (item.summary_30s) return item.summary_30s;
+  if (item.ai_commentary) return item.ai_commentary;
+  return "";
 }
 
 function getDisplayScore(item) {
@@ -201,12 +208,8 @@ function renderNews() {
               <dd>${escapeHtml(item.why_important)}</dd>
             </div>
             <div>
-              <dt>AI解説</dt>
-              <dd>${escapeHtml(item.ai_commentary)}</dd>
-            </div>
-            <div>
-              <dt>30秒要約</dt>
-              <dd>${escapeHtml(item.summary_30s)}</dd>
+              <dt>AI要約</dt>
+              <dd>${escapeHtml(getAiSummary(item))}</dd>
             </div>
           </dl>
           <a class="read-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">元記事を読む</a>
