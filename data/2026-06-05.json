@@ -1,0 +1,521 @@
+{
+  "date": "2026-06-05",
+  "generated_at": "2026-06-05T00:27:46.499513+09:00",
+  "categories": {
+    "ai": "AI",
+    "youtube": "YouTube",
+    "music": "音楽",
+    "realestate": "不動産",
+    "game": "ゲーム",
+    "anime": "アニメ"
+  },
+  "suggestions": [
+    {
+      "title": "「仕事がなくなる？」“AIの影響”可視化へ 東大松尾研、Anthropic、PKSHAが協業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2606/04/2000000058/",
+      "reason": "「AI, Anthropic」に関連しています。"
+    },
+    {
+      "title": "透明カラオケ in 茨城 さくらまやがVaundyを歌いあげる！ - TVer",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNZVFpZTg5M1pNb2pTSGdXY1JBMk0yNkdqazNkUWVGLVQzY05hRXlWdnJfTE4zLUxfWDE2RjRVbU9FeE1FTzBLcFRWSQ?oc=5",
+      "reason": "「Vaundy」に関連しています。"
+    },
+    {
+      "title": "Chilli Beans. /「♪lemonade」「♪rose feat. Vaundy」ほか - ABEMA",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5aEdVWlJDSEdOMGFRQmEzOFZsZ0VULW5IOVNqU05tN1gtdXYxRHJ0SmJUQ2NHbXRxWGgzY3BoZFZYR3ItaVBDcHcxY1ltZURvVFJPRFdRTW0?oc=5",
+      "reason": "「Vaundy」に関連しています。"
+    }
+  ],
+  "items": [
+    {
+      "title": "「仕事がなくなる？」“AIの影響”可視化へ 東大松尾研、Anthropic、PKSHAが協業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2606/04/2000000058/",
+      "source": "ITmedia AI+",
+      "category": "ai",
+      "category_label": "AI",
+      "published": "2026-06-04T07:27:51+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "AI",
+        "Anthropic"
+      ],
+      "why_important": "「AI, Anthropic」に関連しています。",
+      "ai_commentary": "AI領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "東京大学の松尾・岩澤研究室は、米AnthropicおよびAIサービスなどを開発するPKSHA Technologyと協業すると発表した。日本におけるAIの影響を可視化する基盤「Japan AI Index」の構築を目指す。"
+    },
+    {
+      "title": "Google Chromeの新機能「Skills」 AIプロンプトの“毎回手打ち”を不要に",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/04/news042.html",
+      "source": "ITmedia AI+",
+      "category": "ai",
+      "category_label": "AI",
+      "published": "2026-06-04T13:00:00+09:00",
+      "score": 4,
+      "stars": "★★★★☆",
+      "matched_keywords": [
+        "AI"
+      ],
+      "why_important": "「AI」に関連しています。",
+      "ai_commentary": "AI領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "GoogleはChrome向けのAI新機能「Skills in Chrome」を発表した。AIプロンプトを保存してワンクリックで再利用可能にするという。"
+    },
+    {
+      "title": "オートデスク、主要製品向けにAIアシスタント機能を展開 Fusion向けMCPも",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2606/04/news037.html",
+      "source": "ITmedia AI+",
+      "category": "ai",
+      "category_label": "AI",
+      "published": "2026-06-04T09:00:00+09:00",
+      "score": 4,
+      "stars": "★★★★☆",
+      "matched_keywords": [
+        "AI"
+      ],
+      "why_important": "「AI」に関連しています。",
+      "ai_commentary": "AI領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "Autodeskは、主要製品向けに「Autodesk Assistant」のテックプレビュー版を提供する他、Fusion向けのMCPを公開した。設計データや業務コンテキストを理解するAIアシスタントに加え、外部AIとの連携を可能にする機能も提供し、設計／製造業務におけるAI活用の拡大を図る。"
+    },
+    {
+      "title": "Meet the 24 artists in YouTube Music’s Foundry Class of 2026",
+      "url": "https://blog.youtube/creator-and-artist-stories/youtube-music-foundry-class-2026/",
+      "source": "YouTube Official Blog",
+      "category": "youtube",
+      "category_label": "YouTube",
+      "published": "2026-06-03T23:00:00+09:00",
+      "score": 3,
+      "stars": "★★★☆☆",
+      "matched_keywords": [
+        "YouTube"
+      ],
+      "why_important": "「YouTube」に関連しています。",
+      "ai_commentary": "YouTube領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "Meet the 24 independent artists from around the world joining the Foundry Class of 2026, YouTube Music's global artist development program."
+    },
+    {
+      "title": "YouTube launches landmark creator consultation across 27 EU countries",
+      "url": "https://blog.youtube/news-and-events/youtube-european-creator-consultation-survey/",
+      "source": "YouTube Official Blog",
+      "category": "youtube",
+      "category_label": "YouTube",
+      "published": "2026-06-03T14:00:00+09:00",
+      "score": 3,
+      "stars": "★★★☆☆",
+      "matched_keywords": [
+        "YouTube"
+      ],
+      "why_important": "「YouTube」に関連しています。",
+      "ai_commentary": "YouTube領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "YouTube is launching a survey across all 27 EU member states to understand the barriers people face in the creative industries. The findings will provide European policy…"
+    },
+    {
+      "title": "All your favorite channels, all in one place: FOX One and Peacock join Primetime Channels",
+      "url": "https://blog.youtube/news-and-events/youtube-primetime-channels-fox-one-peacock/",
+      "source": "YouTube Official Blog",
+      "category": "youtube",
+      "category_label": "YouTube",
+      "published": "2026-06-02T02:00:00+09:00",
+      "score": 3,
+      "stars": "★★★☆☆",
+      "matched_keywords": [
+        "YouTube"
+      ],
+      "why_important": "「YouTube」に関連しています。",
+      "ai_commentary": "YouTube領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "You can now watch live sports, news, and movies from FOX One and Peacock directly on YouTube Primetime Channels. Access all 104 World Cup matches and your favorite strea…"
+    },
+    {
+      "title": "透明カラオケ in 茨城 さくらまやがVaundyを歌いあげる！ - TVer",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNZVFpZTg5M1pNb2pTSGdXY1JBMk0yNkdqazNkUWVGLVQzY05hRXlWdnJfTE4zLUxfWDE2RjRVbU9FeE1FTzBLcFRWSQ?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-06-04T21:51:40+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Vaundy"
+      ],
+      "why_important": "「Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "透明カラオケ in 茨城 さくらまやがVaundyを歌いあげる！ TVer"
+    },
+    {
+      "title": "Chilli Beans. /「♪lemonade」「♪rose feat. Vaundy」ほか - ABEMA",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5aEdVWlJDSEdOMGFRQmEzOFZsZ0VULW5IOVNqU05tN1gtdXYxRHJ0SmJUQ2NHbXRxWGgzY3BoZFZYR3ItaVBDcHcxY1ltZURvVFJPRFdRTW0?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-05-31T18:12:33+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Vaundy"
+      ],
+      "why_important": "「Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "Chilli Beans. /「♪lemonade」「♪rose feat. Vaundy」ほか ABEMA"
+    },
+    {
+      "title": "Vaundy監督・出口夏希出演「イデアが溢れて眠れない」MV公開｜新曲「気まぐれ」配信リリースへ（E-TALENTBANK） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYeGlqcF9Ld0tnWG12NFJyWm5XVldDRW9jcUdEbDJNemFtLXp6T1VzZTkyNlV6S3BNZnhuWjVOUDB0bFAzOVRzUmdFcFc1eTRpVFVNb0V6bGFsbVBtZ3ZCakh6RVlXbVJMMlVkdzRhVlRMSHRFeDlZQy1EVTZjbm8?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-05-26T16:00:00+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "配信",
+        "Vaundy"
+      ],
+      "why_important": "「配信, Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "Vaundy監督・出口夏希出演「イデアが溢れて眠れない」MV公開｜新曲「気まぐれ」配信リリースへ（E-TALENTBANK） Yahoo!ニュース"
+    },
+    {
+      "title": "カンブリア宮殿【マンションだけじゃない！野村不動産 驚きの戦略】(テレ東、2026/6/11 23:06 OA)の番組情報ページ - tv-tokyo.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTTd5aF9yX0NQbHhGaXdQaE5ycUxUU2FoTUhrYUs1cHRYejF1UUVDMXZ0ajl5RFdCSjhaY0wtejF6aWN1N2s0c1dDd0R6M2xBRkNONG1GbHR0SEpncjRic0FSNWFmNi10amtJTFpNOUEtSDVrZi1QVTAzTDU3N1VtX1Q1cVpKaEhvdjZsbHZxUQ?oc=5",
+      "source": "Google News - 不動産",
+      "category": "realestate",
+      "category_label": "不動産",
+      "published": "2026-06-04T21:06:16+09:00",
+      "score": 4,
+      "stars": "★★★★☆",
+      "matched_keywords": [
+        "不動産",
+        "マンション"
+      ],
+      "why_important": "「不動産, マンション」に関連しています。",
+      "ai_commentary": "不動産領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "カンブリア宮殿【マンションだけじゃない！野村不動産 驚きの戦略】(テレ東、2026/6/11 23:06 OA)の番組情報ページ tv-tokyo.co.jp"
+    },
+    {
+      "title": "「改めて規制検討を」外国人のマンション取得 自民党提言 - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZLTBrTV9SU054bi1hSmgyc0RDMnpYT3VEQ2RucmxOS3E3UnBydDJvWXdYT291RTlnX2lwVkdPNUlUMldQOF8zVmRXRUhzcHdyZTh2Y3l4RmVYRnZidEpwQWhxTjg1cHNPR2JRUXNaN2dudmM?oc=5",
+      "source": "Google News - 不動産",
+      "category": "realestate",
+      "category_label": "不動産",
+      "published": "2026-06-04T21:10:14+09:00",
+      "score": 4,
+      "stars": "★★★★☆",
+      "matched_keywords": [
+        "マンション"
+      ],
+      "why_important": "「マンション」に関連しています。",
+      "ai_commentary": "不動産領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "「改めて規制検討を」外国人のマンション取得 自民党提言 テレ朝NEWS"
+    },
+    {
+      "title": "外国人のマンション取得、規制は当面見送り…自衛隊基地周辺など「重要な土地」は国籍問わず強化へ - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mdW1wR2pYM21abDlpcThtcWd4R1BzbTVFTkhLQWFlR1RsT1MteHhnNnV3UzFubmRhcmh5OC1iRjRSVUQ1X2xOdW5nRTNteDVWM05SZzM0eFY2a21pNElQRV80QjZvQQ?oc=5",
+      "source": "Google News - 不動産",
+      "category": "realestate",
+      "category_label": "不動産",
+      "published": "2026-06-01T15:00:00+09:00",
+      "score": 4,
+      "stars": "★★★★☆",
+      "matched_keywords": [
+        "マンション"
+      ],
+      "why_important": "「マンション」に関連しています。",
+      "ai_commentary": "不動産領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "外国人のマンション取得、規制は当面見送り…自衛隊基地周辺など「重要な土地」は国籍問わず強化へ 読売新聞"
+    },
+    {
+      "title": "『Marvel’s Wolverine』の最新ゲームプレイ映像とストーリーの詳細を公開！ - PlayStation.Blog 日本語",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWmY4RThRdFJnU1BvbEdUWHdtVFQ4clE5dk84NjkzZkZLUms4N1ZlTHBKS3lFR3ZXa29SaWJWU0dKWmloT25rMGZZc2NTUG42NW42MGtHSEUyNWhXclNabE9xMGphV3BNbXBPbVN4QUVjVWJhX2ExdVNFaTlTSzlGZWZR?oc=5",
+      "source": "Google News - ゲーム",
+      "category": "game",
+      "category_label": "ゲーム",
+      "published": "2026-06-03T06:12:42+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "ゲーム",
+        "PlayStation"
+      ],
+      "why_important": "「ゲーム, PlayStation」に関連しています。",
+      "ai_commentary": "ゲーム領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "『Marvel’s Wolverine』の最新ゲームプレイ映像とストーリーの詳細を公開！ PlayStation.Blog 日本語"
+    },
+    {
+      "title": "『Fit Boxing 3 -Your パーソナルトレーナー Nintendo Switch 2 Edition』アップグレードパス予約開始のお知らせ - Digital PR Platform",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBiR0djRjFma2s2bHRCN3FFLXBGdkxjRXFDT0dDVHRGMHQ3ZWQ0OWZnUi14bVpXMGdoNFlxMFJyN0ZIOHc?oc=5",
+      "source": "Google News - ゲーム",
+      "category": "game",
+      "category_label": "ゲーム",
+      "published": "2026-06-04T12:03:58+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Nintendo",
+        "Switch"
+      ],
+      "why_important": "「Nintendo, Switch」に関連しています。",
+      "ai_commentary": "ゲーム領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "『Fit Boxing 3 -Your パーソナルトレーナー Nintendo Switch 2 Edition』アップグレードパス予約開始のお知らせ Digital PR Platform"
+    },
+    {
+      "title": "Nintendo Switch 2版「ELDEN RING Tarnished Edition」が8月28日全世界で発売へ。4種の防具，2種の素性，トレントの外見変更機能などを追加",
+      "url": "https://www.4gamer.net/games/013/G101308/20260605001/",
+      "source": "4Gamer.net",
+      "category": "game",
+      "category_label": "ゲーム",
+      "published": "2026-06-05T00:16:04+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Nintendo",
+        "Switch"
+      ],
+      "why_important": "「Nintendo, Switch」に関連しています。",
+      "ai_commentary": "ゲーム領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "フロム・ソフトウェアは2026年6月4日，NintendoSwitch2用ソフト「ELDENRINGTarnishedEdition」を8月28日に世界同時発売すると発表した。また，パッケージ版は6月5日，ダウンロード版は6月11日0：00に予約受付がスタートする予定だ。"
+    },
+    {
+      "title": "『猫と竜』放送詳細＆第1弾PVが公開！ 追加声優に芹澤優さん、小市眞琴さん、一条和矢さんが決定、コメント到着 - アニメイトタイムズ",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVMHd2bGFLRlRWdURZWEc5V3BoSnhicEtvdk1CellfWjZMMmJZNmwyUXl6Z24wSHZ3MkZYSURvenNDYm5LU1NDQU53V1J0Qjd1dlhXMGwzRnpOd0lWX3RSV1pXdDcxX0tCbFlN?oc=5",
+      "source": "Google News - アニメ",
+      "category": "anime",
+      "category_label": "アニメ",
+      "published": "2026-06-04T18:00:00+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "アニメ",
+        "声優"
+      ],
+      "why_important": "「アニメ, 声優」に関連しています。",
+      "ai_commentary": "アニメ領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "『猫と竜』放送詳細＆第1弾PVが公開！ 追加声優に芹澤優さん、小市眞琴さん、一条和矢さんが決定、コメント到着 アニメイトタイムズ"
+    },
+    {
+      "title": "好きな百合アニメといえば？ アンケート〆切は6月11日",
+      "url": "https://animeanime.jp/article/2026/06/04/99742.html",
+      "source": "アニメ！アニメ！",
+      "category": "anime",
+      "category_label": "アニメ",
+      "published": "2026-06-04T19:05:04+09:00",
+      "score": 3,
+      "stars": "★★★☆☆",
+      "matched_keywords": [
+        "アニメ"
+      ],
+      "why_important": "「アニメ」に関連しています。",
+      "ai_commentary": "アニメ領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "RSSから概要を取得できませんでした。タイトルと元記事を確認してください。"
+    },
+    {
+      "title": "声優の水野亜美、結婚報告 27歳の誕生日で「幸せの場所が増えました！」（オリコン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wT2JMZkJmOGtNbXB3QWNsdGdGc0dvVDBXc2ZaekdMUERKYi1WdDI1NEtXQlVhTEZkRlZtOHNQdnR0SFk2YThHSFNXYm9yc0xORFp6Q0NpTzdJNk9PVU0zT0hvRC0zSDhSbWZHeXZjTk9BQXZVbjVobTVwRVB0dzQ?oc=5",
+      "source": "Google News - アニメ",
+      "category": "anime",
+      "category_label": "アニメ",
+      "published": "2026-06-04T18:39:11+09:00",
+      "score": 3,
+      "stars": "★★★☆☆",
+      "matched_keywords": [
+        "声優"
+      ],
+      "why_important": "「声優」に関連しています。",
+      "ai_commentary": "アニメ領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "声優の水野亜美、結婚報告 27歳の誕生日で「幸せの場所が増えました！」（オリコン） Yahoo!ニュース"
+    },
+    {
+      "title": "Vaundy「イデアが溢れて眠れない」MVに出口夏希が出演、ドラマ「サバ缶、宇宙へ行く」主題歌 - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43dU1wbUEwZzMwdG1BSC04cWx6bmkwbWppRlJGQ2tzUzRSR3NVQUhLUVBGdmMwSGZyMmxqRzJZQlFuajVBRUpPLS1Sc2w?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-05-25T16:00:00+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Vaundy"
+      ],
+      "why_important": "「Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "Vaundy「イデアが溢れて眠れない」MVに出口夏希が出演、ドラマ「サバ缶、宇宙へ行く」主題歌 ナタリー"
+    },
+    {
+      "title": "Vaundy監督＆出口夏希出演“イデアが溢れて眠れない”MV公開。フジテレビ系月9ドラマ「サバ缶、宇宙へ行く」主題歌 - タワーレコード オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45UG5wZDBZUnlYMUJLekYySEhnVEZEdUQxdzBVQU1QT3JBSEpVanktTTBCVXZSTVNRSkxvbXJkeFJaSENmOFBBTm04T1hNQ2x4TGdERUpzZGdSdw?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-05-26T18:00:00+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Vaundy"
+      ],
+      "why_important": "「Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "Vaundy監督＆出口夏希出演“イデアが溢れて眠れない”MV公開。フジテレビ系月9ドラマ「サバ缶、宇宙へ行く」主題歌 タワーレコード オンライン"
+    },
+    {
+      "title": "TVアニメ「黄泉のツガイ」OP＆EDテーマ、yama / Vaundyのスプリットシングルとして、配信＆CDリリース決定！ - ソニーミュージックオフィシャルサイト",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nNDJ0UUJFelZHRkpRb2xETjBUdnp5bTZKVS1ScmwwMzVyLXdrN3V0czgzZXNzNkpWUmVoRWZBYklqWmJGMk4zcnBsaTFTdFZfejdTT1pYR0JodDNXSVYtUQ?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-04-04T14:37:26+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "配信",
+        "Vaundy"
+      ],
+      "why_important": "「配信, Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "TVアニメ「黄泉のツガイ」OP＆EDテーマ、yama / Vaundyのスプリットシングルとして、配信＆CDリリース決定！ ソニーミュージックオフィシャルサイト"
+    },
+    {
+      "title": "2026/05/30 リリカラ Vaundyの新曲「イデアが溢れて眠れない」MVに美術強力 - online.ibnewsnet.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZOVlTd0JMdGQxU0RVSVpUWGxVMTdKbkF5WEUzLXNHY0x5Z2VJdmxWQUhRVGhIWW1DY2Vpb0FGeHVtS1NWd1ZqbTVxYW9ROUR3dld2MzhnZ2tUWnI5?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-05-30T11:31:10+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Vaundy"
+      ],
+      "why_important": "「Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "2026/05/30 リリカラ Vaundyの新曲「イデアが溢れて眠れない」MVに美術強力 online.ibnewsnet.com"
+    },
+    {
+      "title": "Vaundy、SUPER BEAVER、西野カナ、クリープハイプ、乃紫、ROIROM……注目新譜6作をレビュー - Real Sound｜リアルサウンド",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZdXBIeHA1SDhoVVlObUM1NDJ0Vm1GX3R2UDdpd3ZfbUF4NFJPY192VUhDaGZoalVfajEtY0JWRVE1Mi12dkhNNTF0OVFtcmdsNzFpWUJQLXMyd9IBX0FVX3lxTFBKMUtGdW45UFdwblQyOWt0S05UbkYwVnpfSldoekR0Y3RwT3otb1cxVk9FVWwwM3BuSXBGbW9LaWdpOGVZY1dsdTNKQ1hBaDdwYnBqN2FqTnp1Z1J0X0Rj?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-05-29T12:10:38+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Vaundy"
+      ],
+      "why_important": "「Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "Vaundy、SUPER BEAVER、西野カナ、クリープハイプ、乃紫、ROIROM……注目新譜6作をレビュー Real Sound｜リアルサウンド"
+    },
+    {
+      "title": "Vaundy監督＆出口夏希出演「イデアが溢れて眠れない」MV公開。フジテレビ系月9ドラマ\"サバ缶、宇宙へ行く\"主題歌 - skream.jp",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JMDRWdGlrZnhlZjdMZWxlWVpCVE9NN2R1OUs5SjM0REg0QjVtSXBwSkNFM3BjanZuUC1jUkdVcm5xTURrQkxmYUlka1FQeXZsaFBvMkdBclRJSHVuakZrbzh4UDU?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-05-25T16:00:00+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Vaundy"
+      ],
+      "why_important": "「Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "Vaundy監督＆出口夏希出演「イデアが溢れて眠れない」MV公開。フジテレビ系月9ドラマ\"サバ缶、宇宙へ行く\"主題歌 skream.jp"
+    },
+    {
+      "title": "KID FRESINOと折坂悠太の新曲、Vaundy、クリープハイプ、Ayase、BIMなど注目新作を深堀り、SiMのMAH＆花冷え。Yukinaからのメッセージも『New Music Wednesday [Podcast Edition]』 | SPICE - エンタメ特化型情報メディア スパイス - エンタメ特化型情報メディア スパイス",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pUkxpVVdieEFBTGhEY1NlT1dqa2FtbUtoWDVvcUlCNUlod211UlZ0aE1tSkdSQ1E1a1JtMm1zOWRnTy1NbzhTdk5aZXI4LVE?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-05-27T20:00:00+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Vaundy"
+      ],
+      "why_important": "「Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "KID FRESINOと折坂悠太の新曲、Vaundy、クリープハイプ、Ayase、BIMなど注目新作を深堀り、SiMのMAH＆花冷え。Yukinaからのメッセージも『New Music Wednesday [Podcast Edition]』 | SPICE - エンタメ特化型情報メディア スパイス エンタメ特化型情報メディア スパイス"
+    },
+    {
+      "title": "Vaundy、自身が監督／出口夏希が出演する「イデアが溢れて眠れない」MVで“頭の中のカオス”を表現 - Billboard JAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxUGFJV0pXbDM5X3FwbVVDR0pFMDNjRzgtaWJ2MXlGTGNkWnd3VjNHVzhmV1B5M1dQbm1zMWE3UDFhUmJyZ0xNQ29BSWc3cDlMdjNCalFoTGpYeEd0V28xM0tR?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-05-25T23:10:00+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Billboard",
+        "Vaundy"
+      ],
+      "why_important": "「Billboard, Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "Vaundy、自身が監督／出口夏希が出演する「イデアが溢れて眠れない」MVで“頭の中のカオス”を表現 Billboard JAPAN"
+    },
+    {
+      "title": "Vaundy｜プロフィール・楽曲・関連作品・最新情報一覧 - アニメイトタイムズ",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pMnJyTEdjc0tHTE92OTQ5WUxJcVlsNmVoVTlPcjZQd2d1VW1OS3Aya0NpUEE3S0RzYUZDLXc2NXpWcVlJOFpFZWE1d19GTnF0QjAtRHE4SUNpTFBKWW1MQlBUZw?oc=5",
+      "source": "Google News - Vaundy",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-05-26T16:55:26+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "Vaundy"
+      ],
+      "why_important": "「Vaundy」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "Vaundy｜プロフィール・楽曲・関連作品・最新情報一覧 アニメイトタイムズ"
+    },
+    {
+      "title": "ずっと真夜中でいいのに。のツアー「坐・ZOMBIE CRAB LABO」、驚愕の内容だった！ - rockinon.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55NTkyQnUyeHVPV05fLVliRlE1YUl2UDd3dmpuRVRNR3dGclEtZlpOVTM5SmhBUWtRSXBNQ2hNc3NEZ0tNVGVpUTFHSHAwVnM?oc=5",
+      "source": "Google News - ずとまよ",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-06-02T22:15:00+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "why_important": "「ずっと真夜中でいいのに。」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "ずっと真夜中でいいのに。のツアー「坐・ZOMBIE CRAB LABO」、驚愕の内容だった！ rockinon.com"
+    },
+    {
+      "title": "ずっと真夜中でいいのに。 : 正しい偽りからの起床(通常盤): ミュージック 正しい偽りからの起床 正しい偽りからの起床(初回限定盤) CD ずっと真夜中でいいのに [通常盤][CD] - ⁄ 正しい偽りからの起床(初回限定盤 HMV&BOOKS ずとまよ 雅*様 ずっと真夜中でいいのに。正しい偽 - Pemerintah Kota Semarang",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ta2o2WFI4M2tKNklnd3k2X2puZnk1UWZob1BOTGJWNlBZS2hyVlBoUTQzRW5nTjM4bjNaZ19tSFF3S1g3SWZucXVDenA0VW9SbnczaUxsTjVKZVRLanNjTzJTcWdUVGJ3cU4xemdGVnRveFlIdWZYRkln?oc=5",
+      "source": "Google News - ずとまよ",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-06-03T21:56:20+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "ずっと真夜中でいいのに。",
+        "ずとまよ"
+      ],
+      "why_important": "「ずっと真夜中でいいのに。, ずとまよ」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "ずっと真夜中でいいのに。 : 正しい偽りからの起床(通常盤): ミュージック 正しい偽りからの起床 正しい偽りからの起床(初回限定盤) CD ずっと真夜中でいいのに [通常盤][CD] - ⁄ 正しい偽りからの起床(初回限定盤 HMV&BOOKS ずとまよ 雅*様 ずっと真夜中でいいのに。正しい偽 Pemerintah Kota Semarang"
+    },
+    {
+      "title": "『ペルソナ３ リロード』2周年記念 「ずっと真夜中でいいのに。」公式マッシュアップ曲公開！ - ペルソナチャンネル",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1oSDNYZklUUDlFWXZmSk1zV0Y1cDJqeWN2cWR0ZnJYSFZYZ1dZNTc1aWdFc3ZxcHlqcDlDNmkycmg?oc=5",
+      "source": "Google News - ずとまよ",
+      "category": "music",
+      "category_label": "音楽",
+      "published": "2026-02-02T17:00:00+09:00",
+      "score": 5,
+      "stars": "★★★★★",
+      "matched_keywords": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "why_important": "「ずっと真夜中でいいのに。」に関連しています。",
+      "ai_commentary": "音楽領域の流れをつかむために確認しておきたいニュースです。詳しくは元記事を開いて確認してください。",
+      "summary_30s": "『ペルソナ３ リロード』2周年記念 「ずっと真夜中でいいのに。」公式マッシュアップ曲公開！ ペルソナチャンネル"
+    }
+  ]
+}

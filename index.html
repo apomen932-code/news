@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151f">
+  <title>AIニュースダッシュボード</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">Personal AI News</p>
+      <h1>AIニュースダッシュボード</h1>
+      <p class="header-text">あなたの関心に合わせて、毎朝ニュースを重要度順に整理します。</p>
+    </div>
+    <button id="themeToggle" class="icon-button" type="button" aria-label="テーマ切り替え" title="テーマ切り替え">☾</button>
+  </header>
+
+  <main>
+    <section class="status-bar" aria-live="polite">
+      <div>
+        <span class="label">更新日</span>
+        <strong id="updatedDate">2026-06-05</strong>
+      </div>
+      <div>
+        <span class="label">表示件数</span>
+        <strong id="newsCount">読み込み中</strong>
+      </div>
+    </section>
+
+    <section class="suggestions">
+      <div class="section-heading">
+        <p class="eyebrow">Today</p>
+        <h2>今日の提案</h2>
+      </div>
+      <div id="suggestionsList" class="suggestion-list"></div>
+    </section>
+
+    <nav class="tabs" aria-label="カテゴリ">
+      <button class="tab active" data-category="all" type="button">トップ</button>
+      <button class="tab" data-category="ai" type="button">AI</button>
+      <button class="tab" data-category="youtube" type="button">YouTube</button>
+      <button class="tab" data-category="music" type="button">音楽</button>
+      <button class="tab" data-category="realestate" type="button">不動産</button>
+      <button class="tab" data-category="game" type="button">ゲーム</button>
+      <button class="tab" data-category="anime" type="button">アニメ</button>
+    </nav>
+
+    <section class="news-section">
+      <div class="section-heading">
+        <p class="eyebrow">Important</p>
+        <h2 id="sectionTitle">今日の重要ニュース</h2>
+      </div>
+      <div id="newsList" class="news-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>RSSとGemini APIで自動生成。気になる記事は必ず元記事で確認してください。</p>
+  </footer>
+
+  <script>
+    window.NEWS_DATA_FILE = "data/2026-06-05.json";
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

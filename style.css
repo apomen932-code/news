@@ -1,0 +1,288 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f5f7fb;
+  --panel: #ffffff;
+  --panel-soft: #eef3f8;
+  --text: #17202f;
+  --muted: #667085;
+  --line: #d8e0ea;
+  --accent: #0f766e;
+  --accent-strong: #0b5d56;
+  --star: #f59e0b;
+  --shadow: 0 14px 34px rgba(23, 32, 47, 0.08);
+}
+
+[data-theme="dark"] {
+  --bg: #10151f;
+  --panel: #171d2a;
+  --panel-soft: #202838;
+  --text: #edf2f7;
+  --muted: #a7b0c0;
+  --line: #30394d;
+  --accent: #34d399;
+  --accent-strong: #8ff0ce;
+  --star: #fbbf24;
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+}
+
+.app-header,
+main,
+footer {
+  width: min(1040px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px 0 18px;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 8vw, 3.2rem);
+  line-height: 1.1;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+h3 {
+  margin: 6px 0 12px;
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.header-text {
+  max-width: 620px;
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.icon-button {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.status-bar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 8px 0 22px;
+}
+
+.status-bar > div,
+.suggestion-item,
+.news-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.status-bar > div {
+  padding: 14px;
+}
+
+.label {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.suggestions,
+.news-section {
+  margin-top: 22px;
+}
+
+.section-heading {
+  margin-bottom: 12px;
+}
+
+.suggestion-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.suggestion-item {
+  display: block;
+  padding: 16px;
+  text-decoration: none;
+}
+
+.suggestion-item strong {
+  display: block;
+  margin-bottom: 8px;
+  line-height: 1.35;
+}
+
+.suggestion-item span {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0 18px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.tab {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tab.active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.news-list {
+  display: grid;
+  gap: 14px;
+}
+
+.news-card {
+  padding: 18px;
+}
+
+.news-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.stars {
+  color: var(--star);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.category-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--panel-soft);
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.news-card dl {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.news-card dt {
+  color: var(--accent-strong);
+  font-weight: 800;
+}
+
+.news-card dd {
+  margin: 0;
+  color: var(--text);
+}
+
+.read-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 8px;
+  background: var(--panel-soft);
+  color: var(--accent-strong);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.empty {
+  padding: 18px;
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+}
+
+footer {
+  padding: 28px 0 34px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 760px) {
+  .app-header,
+  main,
+  footer {
+    width: min(100% - 22px, 1040px);
+  }
+
+  .app-header {
+    padding-top: 20px;
+  }
+
+  .status-bar,
+  .suggestion-list {
+    grid-template-columns: 1fr;
+  }
+
+  .news-card {
+    padding: 16px;
+  }
+}
